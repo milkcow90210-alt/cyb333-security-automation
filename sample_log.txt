@@ -1,0 +1,10 @@
+2026-04-15 08:01:12 INFO User login successful from 192.168.1.10
+2026-04-15 08:05:44 WARNING Failed login attempt for admin from 203.0.113.5
+2026-04-15 08:06:10 WARNING Failed login attempt for admin from 203.0.113.5
+2026-04-15 08:06:45 WARNING Failed login attempt for root from 198.51.100.23
+2026-04-15 08:10:02 ERROR Service authentication failure from 203.0.113.5
+2026-04-15 08:14:55 INFO File accessed by user1 from 192.168.1.20
+2026-04-15 08:15:30 WARNING Failed login attempt for admin from 203.0.113.5
+2026-04-15 08:17:11 ERROR Repeated connection error from 198.51.100.23
+2026-04-15 08:20:20 WARNING Failed login attempt for guest from 203.0.113.77
+2026-04-15 08:23:59 ERROR Service authentication failure from 203.0.113.77
